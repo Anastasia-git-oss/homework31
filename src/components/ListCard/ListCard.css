@@ -1,0 +1,9 @@
+.li{
+    list-style-type: none;
+    min-width: 270px;
+    min-height: 35px;
+    border-bottom: 1px solid #000000;
+    padding: 10px;
+    color: #ccc;
+    font-size: 20px;
+}
